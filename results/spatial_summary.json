@@ -1,0 +1,95 @@
+{
+  "distance_vs_temp_corr_pearson": -0.9064433386506896,
+  "distance_vs_dtemp_corr_pearson": -0.8296918537497255,
+  "n_clusters": 3,
+  "clusters": [
+    {
+      "moteid": 3,
+      "cluster_id": 0,
+      "cluster_head": 3,
+      "is_cluster_head": true,
+      "x": 19.5,
+      "y": 19.0,
+      "dist_to_ch_m": 0.0,
+      "corr_with_ch": 1.0,
+      "mean_offset_from_ch": 0.0
+    },
+    {
+      "moteid": 41,
+      "cluster_id": 0,
+      "cluster_head": 3,
+      "is_cluster_head": false,
+      "x": 36.5,
+      "y": 30.0,
+      "dist_to_ch_m": 20.248456731316587,
+      "corr_with_ch": 0.9241757209987358,
+      "mean_offset_from_ch": 0.3345625461698145
+    },
+    {
+      "moteid": 22,
+      "cluster_id": 1,
+      "cluster_head": 22,
+      "is_cluster_head": true,
+      "x": 1.5,
+      "y": 23.0,
+      "dist_to_ch_m": 0.0,
+      "corr_with_ch": 1.0,
+      "mean_offset_from_ch": 0.0
+    },
+    {
+      "moteid": 48,
+      "cluster_id": 2,
+      "cluster_head": 48,
+      "is_cluster_head": true,
+      "x": 35.5,
+      "y": 10.0,
+      "dist_to_ch_m": 0.0,
+      "corr_with_ch": 1.0,
+      "mean_offset_from_ch": 0.0
+    },
+    {
+      "moteid": 44,
+      "cluster_id": 2,
+      "cluster_head": 48,
+      "is_cluster_head": false,
+      "x": 40.5,
+      "y": 22.0,
+      "dist_to_ch_m": 13.0,
+      "corr_with_ch": 0.9321378535035623,
+      "mean_offset_from_ch": 0.5884488095187259
+    },
+    {
+      "moteid": 47,
+      "cluster_id": 2,
+      "cluster_head": 48,
+      "is_cluster_head": false,
+      "x": 39.5,
+      "y": 14.0,
+      "dist_to_ch_m": 5.656854249492381,
+      "corr_with_ch": 0.9703638793936696,
+      "mean_offset_from_ch": 0.3089242843746023
+    },
+    {
+      "moteid": 49,
+      "cluster_id": 2,
+      "cluster_head": 48,
+      "is_cluster_head": false,
+      "x": 39.5,
+      "y": 6.0,
+      "dist_to_ch_m": 5.656854249492381,
+      "corr_with_ch": 0.9822792377490066,
+      "mean_offset_from_ch": -0.29814789481144544
+    },
+    {
+      "moteid": 51,
+      "cluster_id": 2,
+      "cluster_head": 48,
+      "is_cluster_head": false,
+      "x": 35.5,
+      "y": 4.0,
+      "dist_to_ch_m": 6.0,
+      "corr_with_ch": 0.9849394831944254,
+      "mean_offset_from_ch": 0.03747521905126969
+    }
+  ]
+}

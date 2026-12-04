@@ -1,0 +1,29 @@
+{
+  "raw_rows_total": 2313682,
+  "raw_null_moteid": 526,
+  "raw_null_target": 526,
+  "raw_invalid_moteid_rows": 10392,
+  "selected_motes": [
+    3,
+    22,
+    41,
+    44,
+    47,
+    48,
+    49,
+    51
+  ],
+  "window_start": "2004-02-28",
+  "window_end": "2004-03-22",
+  "selected_rows_before_cleaning": 341960,
+  "dropped_bad_timestamp": 0,
+  "dropped_missing_target": 0,
+  "dropped_out_of_range": 1,
+  "dropped_duplicate_timestamp": 0,
+  "clean_rows_total": 341959,
+  "tune_rows": 190026,
+  "eval_rows": 151933,
+  "median_sampling_interval_sec": 32.013713,
+  "p95_sampling_interval_sec": 92.55034850000001,
+  "max_sampling_gap_sec": 88748.703836
+}
