@@ -165,9 +165,4 @@ Both the **sensor node** (`SensorNode`) and **central sink** (`SinkNode`) run an
 └── requirements.txt
 ```
 
-Run experiments and unit tests:
-```bash
-pip install -r requirements.txt
-python -m src.run_experiments
-python -m unittest discover -s tests -v
-```
+
